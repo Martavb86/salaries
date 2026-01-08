@@ -68,3 +68,16 @@ Potential extensions of this analysis include:
 ---
 
 ## 📎 Project Structure
+
+kaggle_salaries_analysis/
+
+│
+├── analysis.ipynb
+
+├── README.md
+
+├── .gitignore
+
+└── data/
+
+└── salaries.csv
